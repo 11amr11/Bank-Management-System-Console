@@ -74,7 +74,9 @@ while (true)
     void CreateNewAccount()
     {
         Console.Clear();
-        Console.WriteLine("========== Bank Management System ==========");
+        Console.WriteLine("============================================");
+        Console.WriteLine("|          Bank Management System          |");
+        Console.WriteLine("============================================");
         Console.WriteLine();
 
         ChooseBank();
@@ -163,7 +165,9 @@ while (true)
     void DeleteAccount()
     {
         Console.Clear();
-        Console.WriteLine("========== Bank Management System ==========");
+        Console.WriteLine("============================================");
+        Console.WriteLine("|          Bank Management System          |");
+        Console.WriteLine("============================================");
         Console.WriteLine();
 
         Console.Write("Enter account number to delete: ");
@@ -179,7 +183,9 @@ while (true)
     void ShowAccountDetails()
     {
         Console.Clear();
-        Console.WriteLine("========== Bank Management System ==========");
+        Console.WriteLine("============================================");
+        Console.WriteLine("|          Bank Management System          |");
+        Console.WriteLine("============================================");
         Console.WriteLine();
 
         Console.Write("Enter account number to view details: ");
@@ -196,7 +202,9 @@ while (true)
     void ShowAllUsers()
     {
         Console.Clear();
-        Console.WriteLine("========== Bank Management System ==========");
+        Console.WriteLine("============================================");
+        Console.WriteLine("|          Bank Management System          |");
+        Console.WriteLine("============================================");
         Console.WriteLine();
 
         accountServices.ShowAllUsers();
@@ -210,7 +218,9 @@ while (true)
     void CreateNewUser()
     {
         Console.Clear();
-        Console.WriteLine("========== Bank Management System ==========");
+        Console.WriteLine("============================================");
+        Console.WriteLine("|          Bank Management System          |");
+        Console.WriteLine("============================================");
         Console.WriteLine();
         Console.WriteLine("Enter user details:");
         Console.WriteLine();
@@ -251,7 +261,9 @@ while (true)
     void DeleteUser()
     {
         Console.Clear();
-        Console.WriteLine("========== Bank Management System ==========");
+        Console.WriteLine("============================================");
+        Console.WriteLine("|          Bank Management System          |");
+        Console.WriteLine("============================================");
         Console.WriteLine();
 
         Console.Write("Enter your Password to Delete this User: ");
@@ -275,7 +287,9 @@ while (true)
     void UpdateUser()
     {
         Console.Clear();
-        Console.WriteLine("========== Bank Management System ==========");
+        Console.WriteLine("============================================");
+        Console.WriteLine("|          Bank Management System          |");
+        Console.WriteLine("============================================");
         Console.WriteLine();
         Console.WriteLine("NOTE: IF YOU WANT TO CHANGE A SPECIFIC FIELD PRESS ENTER FOR THE OTHER FIELDS!");
         Console.WriteLine();
@@ -312,7 +326,9 @@ while (true)
     void ShowUserDetails()
     {
         Console.Clear();
-        Console.WriteLine("========== Bank Management System ==========");
+        Console.WriteLine("============================================");
+        Console.WriteLine("|          Bank Management System          |");
+        Console.WriteLine("============================================");
         Console.WriteLine();
 
         accountServices.ShowUserDetails();
@@ -325,7 +341,9 @@ while (true)
     void Login()
     {
         Console.Clear();
-        Console.WriteLine("========== Bank Management System ==========");
+        Console.WriteLine("============================================");
+        Console.WriteLine("|          Bank Management System          |");
+        Console.WriteLine("============================================");
         Console.WriteLine();
         Console.WriteLine("Enter login details:");
         Console.WriteLine();
@@ -346,7 +364,9 @@ while (true)
     void Logout()
     {
         Console.Clear();
-        Console.WriteLine("========== Bank Management System ==========");
+        Console.WriteLine("============================================");
+        Console.WriteLine("|          Bank Management System          |");
+        Console.WriteLine("============================================");
         Console.WriteLine();
 
         accountServices.Logout();
@@ -359,7 +379,9 @@ while (true)
     void Deposit()
     {
         Console.Clear();
-        Console.WriteLine("========== Bank Management System ==========");
+        Console.WriteLine("============================================");
+        Console.WriteLine("|          Bank Management System          |");
+        Console.WriteLine("============================================");
         Console.WriteLine();
 
         string accountNumber = null!;
@@ -393,7 +415,9 @@ while (true)
     void Withdraw()
     {
         Console.Clear();
-        Console.WriteLine("========== Bank Management System ==========");
+        Console.WriteLine("============================================");
+        Console.WriteLine("|          Bank Management System          |");
+        Console.WriteLine("============================================");
         Console.WriteLine();
 
         string accountNumber = null!;
@@ -438,32 +462,37 @@ while (true)
     void MainMenu()
     {
         Console.Clear();
-        Console.WriteLine("========== Bank Management System ==========");
+        Console.WriteLine("============================================");
+        Console.WriteLine("|          Bank Management System          |");
+        Console.WriteLine("============================================");
         Console.WriteLine();
-        Console.WriteLine("1. Create new Bank Account");
-        Console.WriteLine("2. Delete Bank Account");
-        Console.WriteLine("3. Show Bank Account Details");
-        Console.WriteLine("4. Deposit");
-        Console.WriteLine("5. Withdraw");
-        Console.WriteLine("6. Show User Details");
-        Console.WriteLine("7. Update User Details");
-        Console.WriteLine("8. Delete this User");
-        Console.WriteLine("9. Logout");
-        Console.WriteLine("10. Exit");
+        Console.WriteLine("[1] Create new Bank Account.");
+        Console.WriteLine("[2] Delete Bank Account.");
+        Console.WriteLine("[3] Show Bank Account Details.");
+        Console.WriteLine("[4] Deposit.");
+        Console.WriteLine("[5] Withdraw.");
+        Console.WriteLine("[6] Show User Details.");
+        Console.WriteLine("[7] Update User Details.");
+        Console.WriteLine("[8] Delete this User.");
+        Console.WriteLine("[9] Logout.");
+        Console.WriteLine("[10] Exit.");
         Console.WriteLine();
-        Console.Write("Enter your choice: ");
+        Console.WriteLine("============================================");
+        Console.Write("What do you wanna do? Enter your choice between [1 to 10]: ");
     }
-    
+
     void UserMenu()
     {
         Console.Clear();
-        Console.WriteLine("========== Bank Management System ==========");
+        Console.WriteLine("============================================");
+        Console.WriteLine("|          Bank Management System          |");
+        Console.WriteLine("============================================");
         Console.WriteLine();
-        Console.WriteLine("1. Signup");
-        Console.WriteLine("2. Login");
-        Console.WriteLine("3. Show All Users");
-        Console.WriteLine("4. Exit");
-        Console.WriteLine();
-        Console.Write("Enter your choice: ");
+        Console.WriteLine("[1] Signup.");
+        Console.WriteLine("[2] Login.");
+        Console.WriteLine("[3] Show All Users.");
+        Console.WriteLine("[4] Exit.");
+        Console.WriteLine("============================================");
+        Console.Write("What do you wanna do? Enter your choice between [1 to 4]: ");
     }
 }
